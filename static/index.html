@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 大事件</title>
+<meta name="description" content="记录 2017 年 Transformer 以来改变 AI 走向的节点。">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
+<link rel="stylesheet" href="/style.css?v=8">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="title-block">
+      <img class="hero-mark" src="/favicon.svg?v=3" alt="" width="72" height="72">
+      <h1>AI 大事件</h1>
+      <p class="lede quote">
+        “Any sufficiently advanced technology is indistinguishable from magic.”
+        <span class="quote-author">— Arthur C. Clarke</span>
+      </p>
+    </div>
+    <div class="stats" id="stats" aria-label="统计"></div>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="container toolbar-row">
+    <input id="search" class="search" type="search" placeholder="搜索事件、主体、理由…" aria-label="搜索">
+    <select id="year-filter" aria-label="按年份筛选"></select>
+    <button type="button" id="add-btn" class="primary" aria-label="记录事件">＋ 记录事件</button>
+  </div>
+  <div class="container chips-row" id="field-filter" aria-label="按领域筛选"></div>
+</div>
+
+<main class="container">
+  <div id="timeline" class="timeline"></div>
+  <p id="empty" class="empty" hidden>没有匹配的事件。试试放宽筛选条件，或记录一条。</p>
+</main>
+
+<footer class="site-footer">
+  <div class="container">© 2026 AI 大事件</div>
+</footer>
+
+<dialog id="editor">
+  <form id="editor-form">
+    <h2 id="editor-heading">记录事件</h2>
+    <div class="form-grid">
+      <label class="field span2">
+        <span>日期</span>
+        <input name="date" type="date" required>
+      </label>
+      <label class="field span2">
+        <span>主体</span>
+        <input name="actor" type="text" required maxlength="100" placeholder="OpenAI / Google / 欧盟…">
+      </label>
+      <label class="field span2">
+        <span>事件</span>
+        <input name="title" type="text" required maxlength="200" placeholder="一句话说清发生了什么">
+      </label>
+      <label class="field span2">
+        <span>为什么算大事件</span>
+        <textarea name="why" required maxlength="500" rows="3" placeholder="它改变了什么？"></textarea>
+      </label>
+      <label class="field span2">
+        <span>来源链接</span>
+        <input name="source_url" type="url" maxlength="500" placeholder="https://…">
+      </label>
+      <fieldset class="field span2">
+        <legend>领域</legend>
+        <div class="form-fields" id="form-fields"></div>
+      </fieldset>
+    </div>
+    <p class="form-error" id="form-error" role="alert" hidden></p>
+    <div class="form-actions">
+      <button type="button" id="cancel-btn">取消</button>
+      <button type="submit" class="primary" id="save-btn">保存</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="/app.js?v=4"></script>
+</body>
+</html>
