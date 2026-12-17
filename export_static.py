@@ -43,10 +43,10 @@ def main() -> None:
     )
 
     html = (STATIC_DIR / "index.html").read_text(encoding="utf-8")
-    script = re.search(r'<script src="/app\.js[^"]*"></script>', html)
+    script = re.search(r'<script src="[^"]*app\.js[^"]*"></script>', html)
     if script is None:
         raise SystemExit("index.html 里找不到 app.js 的 script 标签，无法注入 data.js")
-    html = html[: script.start()] + '<script src="/data.js"></script>\n' + html[script.start() :]
+    html = html[: script.start()] + '<script src="data.js"></script>\n' + html[script.start() :]
     (DIST_DIR / "index.html").write_text(html, encoding="utf-8")
 
     # Cloudflare Pages 的响应头（可选，安全默认）
