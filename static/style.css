@@ -831,8 +831,8 @@ body.static-mode .actions {
   .chips-row {
     flex-wrap: nowrap;
     overflow-x: auto;
-    margin: 10px -24px 0;
-    padding: 0 24px 2px;
+    margin: 10px 0 0;
+    padding: 0 0 2px;
     scrollbar-width: none;
     overscroll-behavior-x: contain;
     -webkit-overflow-scrolling: touch;
@@ -850,13 +850,6 @@ body.static-mode .actions {
 @media (max-width: 640px) {
   .container {
     padding: 0 16px;
-  }
-
-  .chips-row {
-    margin-left: -16px;
-    margin-right: -16px;
-    padding-left: 16px;
-    padding-right: 16px;
   }
 
   .year {
