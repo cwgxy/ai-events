@@ -19,7 +19,7 @@ import db
 BASE_DIR = Path(__file__).resolve().parent
 STATIC_DIR = BASE_DIR / "static"
 DIST_DIR = BASE_DIR / "dist"
-COPY_FILES = ("app.js", "style.css", "favicon.svg")
+COPY_FILES = ("app.js", "style.css", "favicon.svg", "og-image.png")
 
 
 def main() -> None:
