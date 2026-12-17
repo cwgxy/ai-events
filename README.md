@@ -1,5 +1,7 @@
 # AI 大事件
 
+在线版：<https://cwgxy.github.io/ai-events/>
+
 个人维护的 AI 大事记：记录 2017 年 Transformer 以来改变 AI 走向的节点。
 
 - 数据存在 SQLite（`ai_events.db`），FastAPI 提供接口，原生 JS 渲染时间线
