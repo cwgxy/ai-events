@@ -63,7 +63,7 @@ uvicorn main:app --reload --port 8000
 python3 export_static.py
 ```
 
-**更新流程：** 本地改数据（页面里编辑，或改 `seed.py` 后 `python3 seed.py --reset`）→ `python3 export_static.py` → 上传 `dist/`。
+**更新流程：** 本地改数据（页面里编辑，或改 `seed.py` 后 `python3 seed.py --reset`）→ `python3 export_static.py` → 上传 `dist/`。静态站用相对路径引用资源，可直接部署在 GitHub Pages 的 `/ai-events/` 子路径下。
 
 **上传方式（任选其一）：**
 
