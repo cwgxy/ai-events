@@ -1,4 +1,4 @@
-"""导入种子数据：2017-06 至 2026-12 的已知大事件（68 条）。
+"""导入种子数据：2017-06 至 2026-12 的已知大事件（47 条）。
 
 用法：
     python3 seed.py            # 仅当 events 为空时导入
@@ -25,13 +25,6 @@ EVENTS: list[tuple[str, str, str, str, str, list[str]]] = [
         "https://arxiv.org/abs/1706.03762",
         ["研究范式"],
     ),
-    (
-        "2017-10-18", "DeepMind",
-        "AlphaGo Zero 从零自学，100:0 击败 AlphaGo",
-        "不用任何人类棋谱也能超越人类，证明自我对弈可独立产生超级能力",
-        "https://www.nature.com/articles/nature24270",
-        ["能力"],
-    ),
 
     # ---------- 2018 ----------
     (
@@ -50,13 +43,6 @@ EVENTS: list[tuple[str, str, str, str, str, list[str]]] = [
     ),
 
     # ---------- 2019 ----------
-    (
-        "2019-02-14", "OpenAI",
-        "GPT-2 分阶段发布，15 亿参数引发「太危险」争论",
-        "首次因滥用风险而分阶段开放权重，模型能力与安全治理开始长期拉扯",
-        "https://openai.com/index/better-language-models/",
-        ["能力", "安全事件"],
-    ),
 
     # ---------- 2020 ----------
     (
@@ -87,13 +73,6 @@ EVENTS: list[tuple[str, str, str, str, str, list[str]]] = [
         "https://arxiv.org/abs/2010.11929",
         ["研究范式"],
     ),
-    (
-        "2020-11-30", "DeepMind",
-        "AlphaFold 2 在 CASP14 达到实验级蛋白质结构精度",
-        "解决困扰生物学 50 年的蛋白质折叠问题，AI for Science 的标志性突破",
-        "https://deepmind.google/discover/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology/",
-        ["能力"],
-    ),
 
     # ---------- 2021 ----------
     (
@@ -117,20 +96,6 @@ EVENTS: list[tuple[str, str, str, str, str, list[str]]] = [
         "https://arxiv.org/abs/2103.00020",
         ["研究范式"],
     ),
-    (
-        "2021-06-29", "GitHub / Microsoft",
-        "GitHub Copilot 技术预览，AI 编程助手进入主流",
-        "代码补全从玩具变成生产力工具，重塑开发者工作流",
-        "https://github.blog/2021-06-29-introducing-github-copilot-ai-pair-programmer/",
-        ["产品应用"],
-    ),
-    (
-        "2021-12-20", "LMU / CompVis",
-        "Latent Diffusion 论文，Stable Diffusion 的技术前身",
-        "把扩散过程放进取值空间，让消费级显卡也能训练与生成",
-        "https://arxiv.org/abs/2112.10752",
-        ["研究范式"],
-    ),
 
     # ---------- 2022 ----------
     (
@@ -139,13 +104,6 @@ EVENTS: list[tuple[str, str, str, str, str, list[str]]] = [
         "让模型写出推理过程即可显著提升复杂任务准确率，推理模型的前身",
         "https://arxiv.org/abs/2201.11903",
         ["研究范式"],
-    ),
-    (
-        "2022-03-29", "DeepMind",
-        "Chinchilla 证明「参数不是越大越好」",
-        "同等算力下小模型配更多数据更优，纠正了参数竞赛的方向",
-        "https://arxiv.org/abs/2203.15556",
-        ["研究范式", "算力成本"],
     ),
     (
         "2022-04-06", "OpenAI",
@@ -168,29 +126,8 @@ EVENTS: list[tuple[str, str, str, str, str, list[str]]] = [
         "https://openai.com/index/chatgpt/",
         ["产品应用"],
     ),
-    (
-        "2022-12-15", "Anthropic",
-        "Constitutional AI 论文：用 AI 反馈替代部分人类标注",
-        "提出可扩展的对齐方法，成为 Claude 系列的方法论基础",
-        "https://arxiv.org/abs/2212.08073",
-        ["研究范式"],
-    ),
 
     # ---------- 2023 ----------
-    (
-        "2023-01-23", "Microsoft",
-        "微软向 OpenAI 追加 100 亿美元投资",
-        "云厂商与大模型公司深度绑定，AI 军备竞赛进入资本层面",
-        "https://blogs.microsoft.com/blog/2023/01/23/microsoftandopenaiextendpartnership/",
-        ["产业格局"],
-    ),
-    (
-        "2023-02-24", "Meta",
-        "LLaMA 发布，开源社区开始追平闭源",
-        "权重的意外流出催生无数衍生模型，开源生态被彻底点燃",
-        "https://ai.meta.com/blog/large-language-model-llama-meta-ai/",
-        ["开源生态"],
-    ),
     (
         "2023-03-14", "OpenAI",
         "GPT-4 发布，多模态与推理能力大幅提升",
@@ -219,13 +156,6 @@ EVENTS: list[tuple[str, str, str, str, str, list[str]]] = [
         "https://blog.google/technology/ai/google-gemini-ai/",
         ["能力"],
     ),
-    (
-        "2023-12-08", "欧盟",
-        "《AI 法案》达成政治协议",
-        "全球首部全面 AI 监管法在文本上落定，为各国立法提供模板",
-        "https://www.europarl.europa.eu/news/en/press-room/20231206IPR15699/artificial-intelligence-act-deal-on-comprehensive-rules-for-trustworthy-ai",
-        ["监管政策"],
-    ),
 
     # ---------- 2024 ----------
     (
@@ -240,20 +170,6 @@ EVENTS: list[tuple[str, str, str, str, str, list[str]]] = [
         "Gemini 1.5 支持百万级上下文",
         "长上下文从论文指标变成产品能力，整库文档处理成为现实",
         "https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/",
-        ["能力"],
-    ),
-    (
-        "2024-03-13", "欧盟",
-        "欧洲议会正式通过《AI 法案》",
-        "全球首部全面 AI 监管法完成立法程序，2024-08 生效",
-        "https://www.europarl.europa.eu/news/en/press-room/20240308IPR19015/artificial-intelligence-act-meps-adopt-landmark-law",
-        ["监管政策"],
-    ),
-    (
-        "2024-05-08", "DeepMind / Isomorphic Labs",
-        "AlphaFold 3 预测蛋白质与配体等复合物结构",
-        "从单链结构预测扩展到分子间相互作用，药物研发工具化",
-        "https://www.nature.com/articles/s41586-024-07487-w",
         ["能力"],
     ),
     (
@@ -276,20 +192,6 @@ EVENTS: list[tuple[str, str, str, str, str, list[str]]] = [
         "把「想得久一点」变成新的扩展维度，推理模型成为新赛道",
         "https://openai.com/index/introducing-openai-o1-preview/",
         ["研究范式", "能力"],
-    ),
-    (
-        "2024-10-08", "诺贝尔奖委员会",
-        "诺贝尔物理学奖授予 Hopfield 与 Hinton",
-        "神经网络研究获最高学术认可，AI 从工程进入科学殿堂",
-        "https://www.nobelprize.org/prizes/physics/2024/press-release/",
-        ["社会影响"],
-    ),
-    (
-        "2024-10-09", "诺贝尔奖委员会",
-        "诺贝尔化学奖授予 AlphaFold 团队",
-        "AI 方法首次解决基础科学难题并获得诺奖，AI for Science 获得背书",
-        "https://www.nobelprize.org/prizes/chemistry/2024/press-release/",
-        ["社会影响"],
     ),
     (
         "2024-12-20", "OpenAI",
@@ -343,20 +245,6 @@ EVENTS: list[tuple[str, str, str, str, str, list[str]]] = [
         ["开源生态", "能力"],
     ),
     (
-        "2025-07-21", "OpenAI / Google DeepMind",
-        "推理模型在 IMO 达到金牌水平，以自然语言完成证明",
-        "AI 首次在数学奥林匹克达到金牌标准且不使用外部工具，推理能力里程碑",
-        "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/",
-        ["能力"],
-    ),
-    (
-        "2025-08-02", "欧盟",
-        "《AI 法案》通用人工智能模型义务正式生效",
-        "全球首部全面 AI 监管法进入执行阶段，模型提供方开始承担合规义务",
-        "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
-        ["监管政策"],
-    ),
-    (
         "2025-08-07", "OpenAI",
         "GPT-5 发布，统一快速响应与推理模式",
         "下一代旗舰上线即引发争议：路由故障与 GPT-4o 下架导致用户强烈反弹",
@@ -368,13 +256,6 @@ EVENTS: list[tuple[str, str, str, str, str, list[str]]] = [
         "《人工智能生成合成内容标识办法》施行，强制标注 AI 内容",
         "中国首批强制 AI 生成内容显式与隐式标识规则落地，覆盖文本、图片、音频、视频",
         "https://www.caixinglobal.com/2025-09-03/china-enforces-ai-content-labeling-rules-to-curb-misuse-102358308.html",
-        ["监管政策"],
-    ),
-    (
-        "2025-09-05", "Anthropic",
-        "Anthropic 以 15 亿美元和解作家版权集体诉讼",
-        "美国史上最大版权和解之一，为训练数据侵权定下价格参照",
-        "https://www.npr.org/2025/09/05/nx-s1-5529404/anthropic-settlement-authors-copyright-ai",
         ["监管政策"],
     ),
 
@@ -408,39 +289,11 @@ EVENTS: list[tuple[str, str, str, str, str, list[str]]] = [
         ["安全事件"],
     ),
     (
-        "2026-08-06", "Science",
-        "生成式 AI 设计新型噬菌体基因组",
-        "AI 设计出可对抗耐药菌的功能性病毒基因组，AI for Science 再下一城",
-        "https://www.science.org/doi/10.1126/science.aec2657",
-        ["能力"],
-    ),
-    (
         "2026-09-04", "OpenAI",
         "OpenAI 发布 GPT-6 Astra，称其为 AGI",
         "OpenAI 首次以「通用人工智能」定义自家模型，能力与安全争议同时抵达顶点",
         "https://openai.com/index/gpt-6-astra/",
         ["能力", "研究范式"],
-    ),
-    (
-        "2026-09-08", "OpenAI",
-        "OpenAI 宣称解决纳维-斯托克斯方程光滑性问题，引发优先权争议",
-        "千禧年数学难题首次被宣布攻克，AI 做原创数学与学术规范之争同时爆发",
-        "https://techcrunch.com/2026/09/08/openai-fought-dirty-on-career-making-math-problem-says-nyu-mathematician/",
-        ["能力", "研究范式"],
-    ),
-    (
-        "2026-10-06", "OpenAI",
-        "OpenAI 公布 377 个数学问题成果，含 Kakeya 猜想证明",
-        "一次性公布大量原创数学结果，AI 从解题工具走向数学研究的生产者",
-        "https://www.nytimes.com/2026/10/06/science/openai-math-problems.html",
-        ["能力", "研究范式"],
-    ),
-    (
-        "2026-11-16", "阿里云",
-        "阿里发布 Qwen4-Max，Qwen4 系列旗舰登场",
-        "超稀疏架构面向长程智能体与百万上下文；12 月开源 Qwen4-35B-A3B",
-        "https://qwen.ai/blog?id=qwen4-max",
-        ["能力"],
     ),
     (
         "2026-11-20", "Anthropic",
@@ -514,7 +367,6 @@ EVENTS: list[tuple[str, str, str, str, str, list[str]]] = [
     ),
 ]
 
-
 def main() -> None:
     parser = argparse.ArgumentParser(description="导入 AI 大事件种子数据")
     parser.add_argument("--reset", action="store_true", help="清空 events 后重新导入")
@@ -552,7 +404,6 @@ def main() -> None:
     print(f"已导入 {len(EVENTS)} 条事件。")
     for row in db.stats():
         print(f"  {row['year']}: {row['total']:2d} 条")
-
 
 if __name__ == "__main__":
     main()

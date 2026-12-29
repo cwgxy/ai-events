@@ -16,7 +16,7 @@ cd ai-events
 python3 -m venv .venv          # 只需一次
 source .venv/bin/activate
 pip install -r requirements.txt
-python3 seed.py               # 首次导入 68 条种子数据
+python3 seed.py               # 首次导入 47 条种子数据
 uvicorn main:app --reload --port 8000
 ```
 
@@ -40,7 +40,7 @@ uvicorn main:app --reload --port 8000
 
 1. **开创**：首次出现的新能力、新范式、新路线，或把某条路线推到临界点（Transformer、CoT、o1、AlphaFold、DeepSeek R1）
 2. **颠覆**：改变行业格局、成本结构或交互方式，且影响持续（ChatGPT、Llama 2、GPT-4o、Sora）
-3. **分水岭**：规则或社会认知出现不可逆变化（欧盟《AI 法案》、中国 AI 内容标识办法、诺贝尔奖）
+3. **分水岭**：规则或社会认知出现不可逆变化（中国 AI 内容标识办法、Anthropic 知识垄断抵制）
 
 **排除：** 常规版本迭代与小步更新、一般性模型发布、行业峰会与宣言、普通融资 / IPO / 人事变动、一般诉讼与口水战、小幅 SOTA、同一事件的多方报道（只留最早一手来源）。
 
@@ -50,8 +50,8 @@ uvicorn main:app --reload --port 8000
 
 ## 覆盖范围
 
-- 已收录 **2017-06-12 至 2026-12-28，共 68 条**
-- 2025-06 至 2026-12 的 25 条整理并核实于 2026-12-17（其中 2026-12-15 至 2026-12-28 的 5 条补录并核实于 2026-12-29）；包含 DeepSeek、Qwen、Kimi、GLM、Seedance 等国内主线，以及中国 AI 内容标识办法；部分事件没有易获取的一手页面，来源使用权威媒体报道（AP、Reuters、Guardian、BBC、CNBC、The Verge、SCMP 等）
+- 已收录 **2017-06-12 至 2026-12-28，共 47 条**
+- 2025-06 至 2026-12 的 18 条整理并核实于 2026-12-17（其中 2026-12-15 至 2026-12-28 的 5 条补录并核实于 2026-12-29）；包含 DeepSeek、Qwen、Kimi、GLM、Seedance 等国内主线，以及中国 AI 内容标识办法；部分事件没有易获取的一手页面，来源使用权威媒体报道（AP、Reuters、Guardian、BBC、CNBC、The Verge、SCMP 等）
 - 少数原始公告已下线，来源改用权威媒体或官方产品页：新 Bing（The Verge）、Gemini 2.0（DeepMind 产品页）、DeepSeek 市场冲击（CNBC）
 - 所有来源链接于 2026-12-17 校验，2026-12-29 补录的 5 条来源链接已校验；Meta、Guardian、AP、CISA 等站点会拦截脚本（400/401/403），但浏览器可正常打开
 
