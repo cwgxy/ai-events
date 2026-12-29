@@ -16,7 +16,7 @@ cd ai-events
 python3 -m venv .venv          # 只需一次
 source .venv/bin/activate
 pip install -r requirements.txt
-python3 seed.py               # 首次导入 63 条种子数据
+python3 seed.py               # 首次导入 72 条种子数据
 uvicorn main:app --reload --port 8000
 ```
 
@@ -50,10 +50,10 @@ uvicorn main:app --reload --port 8000
 
 ## 覆盖范围
 
-- 已收录 **2017-06-12 至 2026-12-14，共 63 条**
-- 2025-06 至 2026-12 的 20 条整理并核实于 2026-12-17；包含 DeepSeek、Qwen、Kimi、GLM、Seedance 等国内主线，以及中国 AI 内容标识办法；部分事件没有易获取的一手页面，来源使用权威媒体报道（AP、Reuters、Guardian、BBC、CNBC、The Verge、SCMP 等）
+- 已收录 **2017-06-12 至 2026-12-28，共 72 条**
+- 2025-06 至 2026-12 的 29 条整理并核实于 2026-12-17（其中 2026-12-15 至 2026-12-28 的 9 条补录并核实于 2026-12-29）；包含 DeepSeek、Qwen、Kimi、GLM、Seedance 等国内主线，以及中国 AI 内容标识办法；部分事件没有易获取的一手页面，来源使用权威媒体报道（AP、Reuters、Guardian、BBC、CNBC、The Verge、SCMP 等）
 - 少数原始公告已下线，来源改用权威媒体或官方产品页：新 Bing（The Verge）、Gemini 2.0（DeepMind 产品页）、DeepSeek 市场冲击（CNBC）
-- 所有来源链接于 2026-12-17 校验；Meta、Guardian、AP、CISA 等站点会拦截脚本（400/401/403），但浏览器可正常打开
+- 所有来源链接于 2026-12-17 校验，2026-12-29 补录的 9 条来源链接已校验；Meta、Guardian、AP、CISA 等站点会拦截脚本（400/401/403），但浏览器可正常打开
 
 ## 发布只读静态版（任意静态托管）
 

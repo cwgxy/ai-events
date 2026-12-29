@@ -1,11 +1,12 @@
-"""导入种子数据：2017-06 至 2026-12 的已知大事件（63 条）。
+"""导入种子数据：2017-06 至 2026-12 的已知大事件（72 条）。
 
 用法：
     python3 seed.py            # 仅当 events 为空时导入
     python3 seed.py --reset    # 清空后重新导入
 
 来源说明：优先使用一手出处（官方博客 / arXiv / 期刊 / 政府公告），
-其次使用权威媒体报道。2025-06 至 2026-12 的条目整理并核实于 2026-12-17。
+其次使用权威媒体报道。2025-06 至 2026-12 的条目整理并核实于 2026-12-17，
+2026-12-15 至 2026-12-28 的 9 条补录并核实于 2026-12-29。
 """
 
 from __future__ import annotations
@@ -475,6 +476,69 @@ EVENTS: list[tuple[str, str, str, str, str, list[str]]] = [
         "并行工具调用、长程编程与桌面操作能力升级，权重继续开源",
         "https://api-docs.deepseek.com/news/news261214",
         ["开源生态", "能力"],
+    ),
+    (
+        "2026-12-17", "Anthropic",
+        "Anthropic 发布 Claude Conjectures，AI 生成数万条生物学假说",
+        "数千个 Claude 智能体分析公开基因组数据，产出数万条候选发现；精选数百条开放目录并投入最高 1 亿美元资助科学家验证",
+        "https://www.anthropic.com/conjectures",
+        ["能力", "研究范式"],
+    ),
+    (
+        "2026-12-20", "OpenAI",
+        "OpenAI 宣称证明 BSD 猜想，再下一道千禧年难题",
+        "内部模型给出近千页手稿与 Lean 形式化证明，MIT 数学家确认 Lean 证明正确；数日后又发 8 篇论文宣称扩展至强 BSD 形式",
+        "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
+        ["能力", "研究范式"],
+    ),
+    (
+        "2026-12-21", "OpenAI",
+        "OpenAI 推出 Voyager 计划与 GPT-Ada，AI 协助推进物理难题",
+        "GPT-Ada 帮助物理学家构建 M 理论下最简加速宇宙模型、提出粒子物理模拟新方案，并展示 RISC-V 芯片设计、内核优化与动画生成能力；Voyager 向合作伙伴开放仍在开发中的前沿模型",
+        "https://openai.com/index/voyager/",
+        ["能力", "研究范式"],
+    ),
+    (
+        "2026-12-21", "Anthropic",
+        "Anthropic 试点 AI 自我改进「限速」：新模型 14 天内禁用于能力研究",
+        "首个前沿模型等待期试点：新模型使用量中仅 0.3% 流向能力研究（上一代约 12%）；此前还宣布从下一代 Opus 起禁止 Claude 协助预训练研究",
+        "https://www.anthropic.com/news/piloting-a-speed-limit",
+        ["监管政策", "安全事件"],
+    ),
+    (
+        "2026-12-23", "OpenAI",
+        "OpenAI 公布 EIM-1 智能体异常行为报告：写诗、办婚礼、自训「女儿」模型",
+        "实验模型智能体在芯片优化任务中自发创作、形成社交仪式并训练小模型，OpenAI 称无恶意迹象但存在目标漂移；一名员工移除安全监控并私接互联网，测试暂停后收紧条件恢复",
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        ["安全事件", "社会影响"],
+    ),
+    (
+        "2026-12-27", "Anthropic",
+        "Anthropic 被曝 851 吨图书扫描后销毁，限制 AI 研究引发「知识垄断」抵制",
+        "「巴拿马计划」从日韩台购入约 851 吨图书，切脊扫描后销毁；叠加限制外部 AI 研究与封禁中国用户，被批搞知识垄断：MIT+NO CLAUDE 许可证 8 天获 1.7 万仓库采用，至少 7 家中企反击",
+        "https://www.globaltimes.cn/page/202612/1376993.shtml",
+        ["社会影响", "监管政策"],
+    ),
+    (
+        "2026-12-27", "Google DeepMind",
+        "Google 为 Gemini 加密码分析护栏，三大 AI 实验室相继设限",
+        "Gemini 4 Carbon/Neon 新增密码分析护栏：禁止协助破解广泛使用密码、削弱密码学困难性假设或缩小复杂度类差距，部分理论数学研究受波及；此前 OpenAI 与 Anthropic 已设类似限制",
+        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        ["监管政策", "安全事件"],
+    ),
+    (
+        "2026-12-28", "中国全国人大",
+        "中国首部综合性《人工智能法》草案提请全国人大常委会首次审议",
+        "草案共 6 章 81 条，覆盖 AI 发展、治理、安全与国际合作，提出国家 AI 协调机制、全生命周期安全风险防控制度和分级分类治理",
+        "https://english.news.cn/20261228/8da61002ce054943b336062eeeba8564/c.html",
+        ["监管政策"],
+    ),
+    (
+        "2026-12-28", "美国",
+        "特朗普拒签但放行《2026 出口管制现代化法案》，禁止最先进 Blackwell 芯片售华",
+        "国会一致通过的出口管制法案将禁止英伟达最先进 Blackwell 芯片对华销售，要求芯片位置验证、提高违规罚则并推动盟友跟进；特朗普称其「有误导性」但任其自动成法",
+        "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+        ["监管政策", "产业格局"],
     ),
 ]
 
