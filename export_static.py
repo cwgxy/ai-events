@@ -9,6 +9,7 @@ dist/ 不依赖后端：数据内嵌在 data.js，app.js 检测到 window.__AI_E
 
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import shutil
@@ -37,16 +38,19 @@ def main() -> None:
     for name in COPY_FILES:
         shutil.copy2(STATIC_DIR / name, DIST_DIR / name)
 
-    (DIST_DIR / "data.js").write_text(
-        "window.__AI_EVENTS__ = " + json.dumps(payload, ensure_ascii=False) + ";\n",
-        encoding="utf-8",
-    )
+    data_text = "window.__AI_EVENTS__ = " + json.dumps(payload, ensure_ascii=False) + ";\n"
+    (DIST_DIR / "data.js").write_text(data_text, encoding="utf-8")
+    data_version = hashlib.sha256(data_text.encode("utf-8")).hexdigest()[:8]
 
     html = (STATIC_DIR / "index.html").read_text(encoding="utf-8")
     script = re.search(r'<script src="[^"]*app\.js[^"]*"></script>', html)
     if script is None:
         raise SystemExit("index.html 里找不到 app.js 的 script 标签，无法注入 data.js")
-    html = html[: script.start()] + '<script src="data.js"></script>\n' + html[script.start() :]
+    html = (
+        html[: script.start()]
+        + f'<script src="data.js?v={data_version}"></script>\n'
+        + html[script.start() :]
+    )
     (DIST_DIR / "index.html").write_text(html, encoding="utf-8")
 
     # Cloudflare Pages 的响应头（可选，安全默认）
