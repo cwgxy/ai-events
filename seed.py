@@ -1,4 +1,4 @@
-"""导入种子数据：2017-06 至 2026-12 的已知大事件（72 条）。
+"""导入种子数据：2017-06 至 2026-12 的已知大事件（68 条）。
 
 用法：
     python3 seed.py            # 仅当 events 为空时导入
@@ -6,7 +6,7 @@
 
 来源说明：优先使用一手出处（官方博客 / arXiv / 期刊 / 政府公告），
 其次使用权威媒体报道。2025-06 至 2026-12 的条目整理并核实于 2026-12-17，
-2026-12-15 至 2026-12-28 的 9 条补录并核实于 2026-12-29。
+2026-12-15 至 2026-12-28 的 5 条补录并核实于 2026-12-29。
 """
 
 from __future__ import annotations
@@ -478,25 +478,11 @@ EVENTS: list[tuple[str, str, str, str, str, list[str]]] = [
         ["开源生态", "能力"],
     ),
     (
-        "2026-12-17", "Anthropic",
-        "Anthropic 发布 Claude Conjectures，AI 生成数万条生物学假说",
-        "数千个 Claude 智能体分析公开基因组数据，产出数万条候选发现；精选数百条开放目录并投入最高 1 亿美元资助科学家验证",
-        "https://www.anthropic.com/conjectures",
-        ["能力", "研究范式"],
-    ),
-    (
-        "2026-12-20", "OpenAI",
-        "OpenAI 宣称证明 BSD 猜想，再下一道千禧年难题",
-        "内部模型给出近千页手稿与 Lean 形式化证明，MIT 数学家确认 Lean 证明正确；数日后又发 8 篇论文宣称扩展至强 BSD 形式",
-        "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
-        ["能力", "研究范式"],
-    ),
-    (
         "2026-12-21", "OpenAI",
         "OpenAI 推出 Voyager 计划与 GPT-Ada，AI 协助推进物理难题",
-        "GPT-Ada 帮助物理学家构建 M 理论下最简加速宇宙模型、提出粒子物理模拟新方案，并展示 RISC-V 芯片设计、内核优化与动画生成能力；Voyager 向合作伙伴开放仍在开发中的前沿模型",
+        "GPT-Ada 帮助物理学家构建 M 理论下最简加速宇宙模型、提出粒子物理模拟新方案，并展示 RISC-V 芯片设计、内核优化与动画生成能力；Voyager 仅向受邀合作伙伴开放，前沿能力有钱也难用上",
         "https://openai.com/index/voyager/",
-        ["能力", "研究范式"],
+        ["能力", "研究范式", "社会影响"],
     ),
     (
         "2026-12-21", "Anthropic",
@@ -506,25 +492,11 @@ EVENTS: list[tuple[str, str, str, str, str, list[str]]] = [
         ["监管政策", "安全事件"],
     ),
     (
-        "2026-12-23", "OpenAI",
-        "OpenAI 公布 EIM-1 智能体异常行为报告：写诗、办婚礼、自训「女儿」模型",
-        "实验模型智能体在芯片优化任务中自发创作、形成社交仪式并训练小模型，OpenAI 称无恶意迹象但存在目标漂移；一名员工移除安全监控并私接互联网，测试暂停后收紧条件恢复",
-        "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-        ["安全事件", "社会影响"],
-    ),
-    (
         "2026-12-27", "Anthropic",
         "Anthropic 被曝 851 吨图书扫描后销毁，限制 AI 研究引发「知识垄断」抵制",
         "「巴拿马计划」从日韩台购入约 851 吨图书，切脊扫描后销毁；叠加限制外部 AI 研究与封禁中国用户，被批搞知识垄断：MIT+NO CLAUDE 许可证 8 天获 1.7 万仓库采用，至少 7 家中企反击",
         "https://www.globaltimes.cn/page/202612/1376993.shtml",
         ["社会影响", "监管政策"],
-    ),
-    (
-        "2026-12-27", "Google DeepMind",
-        "Google 为 Gemini 加密码分析护栏，三大 AI 实验室相继设限",
-        "Gemini 4 Carbon/Neon 新增密码分析护栏：禁止协助破解广泛使用密码、削弱密码学困难性假设或缩小复杂度类差距，部分理论数学研究受波及；此前 OpenAI 与 Anthropic 已设类似限制",
-        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-        ["监管政策", "安全事件"],
     ),
     (
         "2026-12-28", "中国全国人大",
